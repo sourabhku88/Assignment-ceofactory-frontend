@@ -1,17 +1,104 @@
-# React + Vite
+# Assignment - CEOFactory (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+This is the frontend application built for the Full Stack Developer assignment provided by CEOFactory (DWISON ADVISORY LLP).
+The application provides a user interface for authentication and opportunity management, communicating with the backend APIs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The UI is fully designed and implemented independently, as no design was provided in the assignment.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack Used
 
-## Expanding the ESLint configuration
+* React.js
+* Vite / CRA (based on setup)
+* Axios (API calls)
+* React Router DOM
+* Tailwind CSS / CSS 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Assignment-ceofactory-frontend
+
+---
+
+## Frontend Setup Instructions
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/sourabhku88/Assignment-ceofactory-frontend
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd Assignment-ceofactory-frontend
+```
+
+3. Install dependencies:
+
+```bash
+pnpm install
+```
+
+4. Start the development server:
+
+```bash
+pnpm run dev
+```
+
+or
+
+```bash
+pnpm start
+```
+
+5. Open in browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## Environment Variables Required
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_API_URL=http://localhost:4000
+```
+
+(Adjust based on backend deployment URL)
+
+---
+
+## API Integration Details
+
+The frontend communicates with the backend using the following APIs:
+
+### Authentication APIs
+
+* `POST /api/auth/register` – Register new user
+* `POST /api/auth/login` – Login user
+* `GET /api/auth/me` – Get logged-in user details
+
+---
+
+### Opportunity APIs
+
+* `GET /api/opportunities` – Get all opportunities
+* `POST /api/opportunities` – Create new opportunity
+* `GET /api/opportunities/:id` – Get single opportunity
+* `PUT /api/opportunities/:id` – Update opportunity
+* `DELETE /api/opportunities/:id` – Delete opportunity
+
+---
+
+## Features
+
+* User authentication (Login/Register)
+* Protected routes
+* Opportunity CRUD operations
+* Token-based authentication (JWT)
+* Responsive UI (mobile + desktop)
+* Clean and simple dashboard interface
